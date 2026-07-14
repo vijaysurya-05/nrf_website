@@ -1,0 +1,226 @@
+.why-section{
+
+    background:#f8f5f2;
+
+    padding:120px 80px;
+}
+
+.why-subtitle{
+
+    text-align:center;
+
+    max-width:700px;
+
+    margin:auto;
+
+    color:#777;
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    margin-bottom:70px;
+}
+
+.why-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:30px;
+}
+
+.why-card{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:40px 30px;
+
+    text-align:center;
+
+    transition:.35s;
+
+    cursor:pointer;
+}
+
+.why-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 20px 40px rgba(0,0,0,.08);
+}
+
+.why-icon{
+
+    font-size:52px;
+
+    margin-bottom:25px;
+
+    transition:.3s;
+}
+
+.why-card:hover .why-icon{
+
+    transform:scale(1.15);
+}
+
+.why-card h3{
+
+    font-family:"Playfair Display",serif;
+
+    font-size:28px;
+
+    margin-bottom:18px;
+
+    color:#222;
+}
+
+.why-card p{
+
+    color:#666;
+
+    line-height:1.8;
+}
+
+/* ========================= */
+/* Laptop */
+/* ========================= */
+
+@media (max-width:1200px){
+
+    .why-section{
+
+        padding:100px 60px;
+    }
+
+    .why-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+        gap:25px;
+    }
+
+}
+
+/* ========================= */
+/* Tablet */
+/* ========================= */
+
+@media (max-width:992px){
+
+    .why-section{
+
+        padding:90px 40px;
+    }
+
+    .why-subtitle{
+
+        font-size:17px;
+
+        margin-bottom:50px;
+    }
+
+    .why-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+        gap:25px;
+    }
+
+    .why-card{
+
+        padding:35px 25px;
+    }
+
+    .why-icon{
+
+        font-size:46px;
+    }
+
+    .why-card h3{
+
+        font-size:24px;
+    }
+
+}
+
+/* ========================= */
+/* Mobile */
+/* ========================= */
+
+@media (max-width:768px){
+
+    .why-section{
+
+        padding:80px 25px;
+    }
+
+    .why-subtitle{
+
+        font-size:16px;
+
+        margin-bottom:40px;
+    }
+
+    .why-grid{
+
+        grid-template-columns:1fr;
+    }
+
+    .why-card{
+
+        padding:30px 22px;
+    }
+
+    .why-icon{
+
+        font-size:42px;
+    }
+
+    .why-card h3{
+
+        font-size:22px;
+    }
+
+    .why-card p{
+
+        font-size:15px;
+    }
+
+}
+
+/* ========================= */
+/* Small Mobile */
+/* ========================= */
+
+@media (max-width:480px){
+
+    .why-section{
+
+        padding:70px 18px;
+    }
+
+    .why-card{
+
+        padding:25px 18px;
+    }
+
+    .why-icon{
+
+        font-size:38px;
+    }
+
+    .why-card h3{
+
+        font-size:20px;
+    }
+
+    .why-card p{
+
+        font-size:14px;
+    }
+
+}

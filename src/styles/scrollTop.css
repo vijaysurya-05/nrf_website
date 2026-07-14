@@ -1,0 +1,58 @@
+.scroll-top{
+
+    position:fixed;
+
+    bottom:110px;
+
+    right:30px;
+
+    width:58px;
+
+    height:58px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#7A3E48;
+
+    color:white;
+
+    font-size:26px;
+
+    cursor:pointer;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transform:translateY(20px);
+
+    transition:.35s;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+
+    z-index:998;
+}
+
+.scroll-top.show{
+
+    opacity:1;
+
+    visibility:visible;
+
+    transform:translateY(0);
+}
+
+.scroll-top:hover{
+
+    background:#C8A27A;
+
+    transform:translateY(-6px);
+}

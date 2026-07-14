@@ -1,0 +1,282 @@
+.consultation{
+
+    padding:130px 80px;
+
+    background:#7A3E48;
+
+    text-align:center;
+
+    color:white;
+}
+
+.consultation h2{
+
+    font-family:"Playfair Display",serif;
+
+    font-size:56px;
+
+    line-height:1.2;
+
+    margin-bottom:30px;
+}
+
+.consultation p{
+
+    max-width:700px;
+
+    margin:auto;
+
+    line-height:1.9;
+
+    font-size:19px;
+
+    color:rgba(255,255,255,.88);
+
+    margin-bottom:45px;
+}
+
+.consultation button{
+
+    padding:18px 45px;
+
+    border:none;
+
+    background:white;
+
+    color:#222;
+
+    font-weight:600;
+
+    letter-spacing:2px;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+    margin-bottom:70px;
+}
+
+.consultation button:hover{
+
+    background:#C8A27A;
+
+    color:white;
+
+    transform:translateY(-4px);
+}
+
+.contact-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+}
+
+.contact-card{
+
+    background:rgba(255,255,255,.08);
+
+    padding:40px;
+
+    border-radius:20px;
+
+    transition:.35s;
+
+    backdrop-filter:blur(10px);
+}
+
+.contact-card:hover{
+
+    transform:translateY(-10px);
+
+    background:rgba(255,255,255,.14);
+}
+
+.contact-card svg{
+
+    font-size:42px;
+
+    margin-bottom:20px;
+
+    color:#C8A27A;
+}
+
+.contact-card h3{
+
+    margin-bottom:12px;
+
+    font-family:"Playfair Display",serif;
+
+    font-size:28px;
+}
+
+.contact-card span{
+
+    color:rgba(255,255,255,.85);
+}
+
+/* ========================= */
+/* Laptop */
+/* ========================= */
+
+@media (max-width:1200px){
+
+    .consultation{
+
+        padding:110px 60px;
+    }
+
+    .consultation h2{
+
+        font-size:48px;
+    }
+
+}
+
+/* ========================= */
+/* Tablet */
+/* ========================= */
+
+@media (max-width:992px){
+
+    .consultation{
+
+        padding:90px 40px;
+    }
+
+    .consultation h2{
+
+        font-size:42px;
+    }
+
+    .consultation p{
+
+        font-size:17px;
+    }
+
+    .contact-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+        gap:25px;
+    }
+
+    .contact-card{
+
+        padding:30px;
+    }
+
+    .contact-card h3{
+
+        font-size:24px;
+    }
+
+}
+
+/* ========================= */
+/* Mobile */
+/* ========================= */
+
+@media (max-width:768px){
+
+    .consultation{
+
+        padding:80px 25px;
+    }
+
+    .consultation h2{
+
+        font-size:34px;
+    }
+
+    .consultation p{
+
+        font-size:16px;
+
+        margin-bottom:35px;
+    }
+
+    .consultation button{
+
+        width:100%;
+
+        padding:18px;
+
+        margin-bottom:50px;
+    }
+
+    .contact-grid{
+
+        grid-template-columns:1fr;
+
+        gap:20px;
+    }
+
+    .contact-card{
+
+        padding:28px 22px;
+    }
+
+    .contact-card svg{
+
+        font-size:36px;
+    }
+
+    .contact-card h3{
+
+        font-size:22px;
+    }
+
+}
+
+/* ========================= */
+/* Small Mobile */
+/* ========================= */
+
+@media (max-width:480px){
+
+    .consultation{
+
+        padding:70px 18px;
+    }
+
+    .consultation h2{
+
+        font-size:30px;
+    }
+
+    .consultation p{
+
+        font-size:15px;
+    }
+
+    .consultation button{
+
+        font-size:14px;
+
+        letter-spacing:1px;
+    }
+
+    .contact-card{
+
+        padding:24px 18px;
+    }
+
+    .contact-card svg{
+
+        font-size:32px;
+    }
+
+    .contact-card h3{
+
+        font-size:20px;
+    }
+
+    .contact-card span{
+
+        font-size:14px;
+    }
+
+}

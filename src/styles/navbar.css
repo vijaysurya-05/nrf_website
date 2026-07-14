@@ -1,0 +1,196 @@
+.navbar{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:28px 70px;
+
+    z-index:1000;
+
+    color:white;
+
+    transition:.35s ease;
+}
+
+/* ---------- LOGO ---------- */
+
+.logo{
+
+    flex:1;
+
+    font-family:"Poppins",serif;
+
+    font-size:26px;
+
+    font-weight:700;
+
+    letter-spacing:3px;
+
+    cursor:pointer;
+}
+
+.logo a{
+
+    color:inherit;
+
+    text-decoration:none;
+
+    transition:.3s;
+}
+
+/* ---------- NAV LINKS ---------- */
+
+.nav-links{
+
+    flex:2;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:42px;
+
+    list-style:none;
+
+    text-transform:uppercase;
+
+    font-size:14px;
+
+    letter-spacing:2px;
+
+    font-weight:500;
+}
+
+/* Every nav item */
+
+.nav-links li{
+
+    list-style:none;
+}
+
+/* Anchor */
+
+.nav-links li a{
+
+    position:relative;
+
+    display:inline-block;
+
+    color:inherit;
+
+    text-decoration:none;
+
+    cursor:pointer;
+
+    transition:.3s ease;
+}
+
+/* Hover underline */
+
+.nav-links li a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-8px;
+
+    width:0;
+
+    height:2px;
+
+    background:#d8b08c;
+
+    transition:width .35s ease;
+}
+
+/* Hover */
+
+.nav-links li a:hover{
+
+    color:#d8b08c;
+}
+
+.nav-links li a:hover::after{
+
+    width:100%;
+}
+
+/* Active link (we'll activate this later with scroll spy) */
+
+.active-link{
+
+    color:#d8b08c !important;
+}
+
+.active-link::after{
+
+    width:100%;
+}
+
+/* ---------- ICONS ---------- */
+
+.icons{
+
+    flex:1;
+
+    display:flex;
+
+    justify-content:flex-end;
+
+    gap:20px;
+
+    font-size:22px;
+}
+
+.icons svg{
+
+    cursor:pointer;
+
+    transition:.3s ease;
+}
+
+.icons svg:hover{
+
+    color:#d8b08c;
+
+    transform:translateY(-2px);
+}
+
+/* ---------- AFTER SCROLL ---------- */
+
+.scrolled{
+
+    background:white;
+
+    color:#222;
+
+    box-shadow:0 3px 15px rgba(0,0,0,.08);
+
+    padding:18px 70px;
+}
+
+/* ---------- MOBILE OVERLAY ---------- */
+
+.menu-overlay{
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.45);
+
+    z-index:998;
+}

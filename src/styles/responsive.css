@@ -1,0 +1,184 @@
+/* =======================
+   TABLET
+======================= */
+
+@media (max-width:1024px){
+
+.hero{
+
+    padding-left:60px;
+}
+
+.hero h1{
+
+    font-size:58px;
+}
+
+.category-grid,
+.craft-grid,
+.why-grid,
+.testimonial-grid,
+.contact-grid,
+.instagram-grid{
+
+    grid-template-columns:repeat(2,1fr);
+}
+
+.footer-container{
+
+    grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+/* =======================
+   MOBILE
+======================= */
+
+@media (max-width:768px){
+
+.navbar{
+
+    padding:18px 28px;
+}
+
+.icons{
+
+    display:none;
+}
+
+.menu-icon{
+
+    display:block;
+
+    font-size:32px;
+
+    cursor:pointer;
+
+    z-index:1100;
+}
+
+.menu-overlay{
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.45);
+
+    z-index:998;
+}
+
+.nav-links{
+
+    position:fixed;
+
+    top:0;
+
+    right:-100%;
+
+    width:280px;
+
+    height:100vh;
+
+    background:white;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:40px;
+
+    transition:.4s;
+
+    z-index:999;
+
+    box-shadow:-8px 0 30px rgba(0,0,0,.15);
+}
+
+.nav-links.active{
+
+    right:0;
+}
+
+.nav-links li{
+
+    font-size:18px;
+
+    letter-spacing:2px;
+}
+
+.hero{
+
+    padding:120px 30px 60px;
+
+    text-align:center;
+
+    justify-content:center;
+}
+
+.hero-content{
+
+    max-width:100%;
+}
+
+.hero h1{
+
+    font-size:44px;
+}
+
+.description{
+
+    font-size:17px;
+}
+
+.services,
+.craftsmanship,
+.why-section,
+.testimonials,
+.consultation,
+.instagram{
+
+    padding:80px 30px;
+}
+
+.category-grid,
+.craft-grid,
+.why-grid,
+.testimonial-grid,
+.contact-grid,
+.instagram-grid{
+
+    grid-template-columns:1fr;
+}
+
+.footer-container{
+
+    grid-template-columns:1fr;
+
+    text-align:center;
+}
+
+.footer-column p,
+.footer-column span{
+
+    justify-content:center;
+}
+
+.socials{
+
+    justify-content:center;
+}
+
+}
+
+/* Desktop */
+
+.menu-icon{
+
+    display:none;
+}

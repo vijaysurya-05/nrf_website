@@ -1,0 +1,271 @@
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    align-items:center;
+
+    padding:0 120px;
+
+    color:white;
+
+    background:
+    linear-gradient(
+        rgba(0,0,0,.35),
+        rgba(0,0,0,.20)
+    ),
+    url("https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=1800");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+}
+
+.hero-content{
+
+    max-width:620px;
+
+    margin-top:40px;
+}
+
+.subtitle{
+
+    color:#efd6bd;
+
+    letter-spacing:6px;
+
+    font-size:15px;
+
+    margin-bottom:20px;
+}
+
+.hero h1{
+
+    font-family:"Playfair Display",serif;
+
+    font-size:78px;
+
+    line-height:1.05;
+
+    margin-bottom:25px;
+}
+
+.description{
+
+    max-width:560px;
+
+    font-size:22px;
+
+    line-height:1.7;
+
+    margin-bottom:45px;
+
+    color:rgba(255,255,255,.92);
+}
+
+/* ========================= */
+/* PREMIUM BUTTON */
+/* ========================= */
+
+.hero-btn{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:16px;
+
+    border:none;
+
+    background:white;
+
+    color:#222;
+
+    padding:18px 42px;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    letter-spacing:2px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    transition:all .35s ease;
+}
+
+.hero-btn span{
+
+    transition:.35s ease;
+}
+
+.hero-btn .arrow{
+
+    font-size:20px;
+
+    display:flex;
+
+    align-items:center;
+
+    transition:transform .35s ease;
+}
+
+.hero-btn:hover{
+
+    background:#d8b08c;
+
+    color:white;
+
+    transform:translateY(-6px) scale(1.03);
+
+    box-shadow:
+    0 18px 35px rgba(0,0,0,.28),
+    0 8px 18px rgba(216,176,140,.35);
+}
+
+.hero-btn:hover .arrow{
+
+    transform:translateX(12px);
+}
+
+/* ========================= */
+/* Laptop */
+/* ========================= */
+
+@media (max-width:1200px){
+
+    .hero{
+
+        padding:0 80px;
+    }
+
+    .hero h1{
+
+        font-size:68px;
+    }
+
+    .description{
+
+        font-size:20px;
+    }
+
+}
+
+/* ========================= */
+/* Tablet */
+/* ========================= */
+
+@media (max-width:992px){
+
+    .hero{
+
+        padding:0 60px;
+    }
+
+    .hero-content{
+
+        max-width:540px;
+    }
+
+    .hero h1{
+
+        font-size:58px;
+    }
+
+    .description{
+
+        font-size:18px;
+    }
+
+}
+
+/* ========================= */
+/* Mobile */
+/* ========================= */
+
+@media (max-width:768px){
+
+    .hero{
+
+        justify-content:center;
+
+        text-align:center;
+
+        padding:120px 30px 70px;
+    }
+
+    .hero-content{
+
+        max-width:100%;
+
+        margin-top:0;
+    }
+
+    .subtitle{
+
+        font-size:13px;
+
+        letter-spacing:4px;
+    }
+
+    .hero h1{
+
+        font-size:46px;
+
+        line-height:1.15;
+    }
+
+    .description{
+
+        max-width:100%;
+
+        font-size:17px;
+
+        line-height:1.8;
+    }
+
+    .hero-btn{
+
+        width:100%;
+
+        padding:18px;
+
+        font-size:14px;
+    }
+
+}
+
+/* ========================= */
+/* Small Mobile */
+/* ========================= */
+
+@media (max-width:480px){
+
+    .hero{
+
+        padding:110px 20px 60px;
+    }
+
+    .hero h1{
+
+        font-size:38px;
+    }
+
+    .description{
+
+        font-size:16px;
+    }
+
+    .hero-btn{
+
+        letter-spacing:1px;
+    }
+
+}
